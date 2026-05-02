@@ -1,0 +1,18 @@
+{
+  "snapshot_date": "2026-05-02",
+  "version": "v2.1",
+  "scale": {
+    "formulae": 5359,
+    "herbs": 972,
+    "diseases": 11115,
+    "protein_targets": 8481,
+    "compounds_approx": 16000,
+    "formula_disease_pairs": 16985188,
+    "herb_disease_pairs": 1959725,
+    "literature_evidence_total": 202808,
+    "gold_standard_anchors": 95822,
+    "bilingual_disease_entries": 11116,
+    "clinical_trials_indexed": 88266
+  },
+  "_note": "Methodology and source attribution withheld as trade secret."
+}

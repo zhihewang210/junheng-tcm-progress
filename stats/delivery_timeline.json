@@ -1,0 +1,22 @@
+[
+  {
+    "phase": 1,
+    "summary": "Project initiation and pipeline foundation"
+  },
+  {
+    "phase": 2,
+    "summary": "Knowledge graph operational; statistical framework"
+  },
+  {
+    "phase": 3,
+    "summary": "Web UI v1; bilingual research interface"
+  },
+  {
+    "phase": 4,
+    "summary": "Reference scaling; evidence framework upgrade; UI v2"
+  },
+  {
+    "phase": "next",
+    "summary": "Computational safety screening (in progress)"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "snapshot_date": "2026-05-02",
+  "evidence_tiers": [
+    {
+      "tier_label": "T1",
+      "count": 3256144
+    },
+    {
+      "tier_label": "T2",
+      "count": 2173554
+    },
+    {
+      "tier_label": "T3a",
+      "count": 101898
+    },
+    {
+      "tier_label": "T3b",
+      "count": 73427
+    },
+    {
+      "tier_label": "T3c",
+      "count": 27483
+    },
+    {
+      "tier_label": "T4",
+      "count": 28648
+    }
+  ],
+  "_note": "Tier semantics intentionally obfuscated. Real label mapping is internal."
+}
