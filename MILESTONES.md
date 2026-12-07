@@ -1,70 +1,46 @@
 # Milestones
 
-Project active development since **2024-Q2**.
-Phase progression (most recent first):
+Selected progress, most recent first.
 
----
+## Research review and quality checks
 
-## Phase 4 — Reference scaling & UI v2 *(current)*
+- Reviewed the existing research baseline and clarified the research direction.
+- Added automated regression checks and established a repeatable internal review process.
+- Improved consistency in the terminology used for internal review.
 
-- Reference data expanded by an order of magnitude
-- Evidence quality framework upgraded with multi-tier validation
-- Research-grade UI deployment with interactive visualizations
-- Cross-modal query support (forward and reverse)
+Further research development and verification are the next documented steps.
 
-## Phase 3 — Web UI v1
+## Reference expansion and interface updates
 
-- Interactive query interface deployed
-- Multi-modal visualization (network graphs, ranking tables)
-- Bilingual presentation layer
+- Expanded the research reference collection and updated how evidence is presented.
+- Updated the web research interface and its interactive views.
 
-## Phase 2 — Knowledge graph operational
+## Research interface
 
-- Multi-database integration completed
-- Statistical analysis framework operational
-- Initial reference cross-validation
+- Established a bilingual interface for exploring research data.
 
-## Phase 1 — Foundation
+## Foundation
 
-- Research data pipeline established
-- Initial integration of selected biomedical sources
-- Quality assurance procedures put in place
+- Established the initial research workflow and brought together biomedical reference data.
 
----
+## Historical scale snapshot
 
-## Scale (current snapshot)
+These figures are from the published **2026-05-02** snapshot. See the
+[original scale file](stats/data_scale.json) and the
+[December status snapshot](stats/progress_2026-12-07.json).
 
-| Metric | Value |
+| Metric | Published value |
 |---|---:|
-| Formulae | 5,359 |
 | Herbal materials | 972 |
 | Disease entities | 11,115 |
-| Protein targets | 8,481 |
-| Curated relationships (formula × disease) | 17M+ |
-| Top-tier literature evidence | 200K+ |
-| Gold-standard reference relationships | 95K+ |
-| Bilingual disease entries | 11,116 |
-| Indexed clinical trials | 88K+ |
-
-*Scale metrics are also available as machine-readable JSON in `stats/`.*
-
----
-
-## In progress
-
-- Computational safety screening
-- Continued database integration
-
----
+| Literature evidence records | 202,808 |
 
 ## What this log does NOT include
 
-- Specific database names used
+- Specific data sources or database names
 - Methodology, algorithms, or formulas
-- Tier system semantics or weighting
-- API surface area
-- Code organization or architecture details
+- Evidence-tier definitions or weighting
+- API details, code organization, or system architecture
 - Internal evaluation results
 
-These materials are retained as **internal trade secrets**. See `README.md`
-for details on repository scope.
+These materials are confidential. See the [repository scope](README.md#repository-scope).

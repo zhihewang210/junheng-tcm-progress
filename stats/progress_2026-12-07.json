@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-12-07",
+  "public_repository_before_update": {
+    "commit_count": 1
+  },
+  "selected_historical_scale": {
+    "snapshot_date": "2026-05-02",
+    "source": "data_scale.json",
+    "scale": {
+      "herbs": 972,
+      "diseases": 11115,
+      "literature_evidence_total": 202808
+    }
+  },
+  "_note": "The as_of date records the status review. The scale figures come from the May snapshot. No scale measurements were taken for this update."
+}
