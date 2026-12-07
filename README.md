@@ -13,7 +13,8 @@ provides a web-based research interface.
   figures in JSON.
 
 The public record preceding this update consists of one initial snapshot
-commit. The [screenshots directory](screenshots/) contains a placeholder.
+commit. The [screenshots directory](screenshots/) contains masked captures of the
+research interface landing view (added 2026-12-07).
 
 ## Repository scope
 
